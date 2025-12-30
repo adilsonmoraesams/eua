@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 28: FluentValidation Pro - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Robustness: Advanced</div>
+        <h1>Dia 28: Validação Pro e Assíncrona</h1>
+        <p class="intro">
+          Vá além do básico. Aprenda a validar regras de negócio complexas que
+          dependem de consultas ao banco de dados e serviços externos.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. MustAsync: O Poder do Banco</h2>
+        <p>
+          Valide a unicidade de registros ou a existência de dependências
+          diretamente no fluxo de validação da sua camada Application.
+        </p>
+        <pre><code class="csharp">.MustAsync(async (email, ct) => !await repo.Exists(email))</code></pre>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. Regras de Domínio Rica</h2>
+        <div
+          class="card"
+          style="
+            background: rgba(45, 212, 191, 0.05);
+            border: 1px solid #2dd4bf;
+          "
+        >
+          <h4 style="color: #2dd4bf; margin-top: 0">Context Awareness</h4>
+          <p style="font-size: 0.85rem">
+            Injete repositórios nos seus validadores. Transforme-os em guardiões
+            da integridade do seu ERP.
+          </p>
+        </div>
+      </section>
+
+      <footer class="status-footer">
+        <p>Próximo Passo: <strong>Global Error Handling (.NET 8)</strong></p>
+        <p><span class="checkbox"></span> Status: Designing</p>
+      </footer>
+    </div>
+  </body>
+</html>

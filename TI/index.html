@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portal de Estudos - Rumo aos EUA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      .welcome-text {
+        font-size: 1.1rem;
+        max-width: 600px;
+        margin: 0 auto 30px;
+        color: var(--text-secondary);
+      }
+      /* Grid Compacto para Muitos Dias */
+      .days-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 15px;
+        margin-top: 30px;
+      }
+      .card.day-card {
+        padding: 15px;
+        text-align: left;
+        min-height: 140px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .card.day-card h3 {
+        font-size: 1rem;
+        margin: 8px 0;
+      }
+      .card.day-card p {
+        font-size: 0.85rem;
+        line-height: 1.3;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container" style="text-align: center">
+      <header>
+        <div class="badge">Estudos Internacionais</div>
+        <h1 style="margin-top: 15px">Jornada Fullstack .NET + Angular</h1>
+        <p class="welcome-text">
+          Seu hub central de recursos para conquistar a vaga dos seus sonhos no
+          mercado americano.
+        </p>
+      </header>
+
+      <div
+        class="card-grid"
+        style="grid-template-columns: 1fr 1fr; max-width: 600px; margin: 0 auto"
+      >
+        <a href="cronograma.html" class="card" style="padding: 15px">
+          <h3>📅 Cronograma</h3>
+        </a>
+        <a href="acompanhamento.html" class="card" style="padding: 15px">
+          <h3>📊 Progresso</h3>
+        </a>
+      </div>
+
+      <h2 style="justify-content: center; margin-top: 60px">
+        🚀 Trilha de Estudos (Mês 1)
+      </h2>
+      <div class="days-grid">
+        <!-- Semana 1-2: Fundamentos .NET 8 -->
+        <a href="conteudo/dia-01-intro-dotnet8.html" class="card day-card">
+          <span class="badge">Dia 1</span>
+          <h3>Intro .NET 8</h3>
+          <p>Compilação e Runtime.</p>
+        </a>
+        <a
+          href="conteudo/dia-02-ecossistema-dotnet-moderno.html"
+          class="card day-card"
+        >
+          <span class="badge">Dia 2</span>
+          <h3>Ecosystem</h3>
+          <p>SDK vs Runtime.</p>
+        </a>
+        <a href="conteudo/dia-03-minimal-apis.html" class="card day-card">
+          <span class="badge">Dia 3</span>
+          <h3>Minimal APIs</h3>
+          <p>Endpoints & Injeção.</p>
+        </a>
+        <a
+          href="conteudo/dia-04-minimal-apis-avancado.html"
+          class="card day-card"
+        >
+          <span class="badge">Dia 4</span>
+          <h3>Advanced Minimal</h3>
+          <p>Filters & Validation.</p>
+        </a>
+        <a
+          href="conteudo/dia-05-dependency-injection.html"
+          class="card day-card"
+        >
+          <span class="badge">Dia 5</span>
+          <h3>DI Deep Dive</h3>
+          <p>Lifetimes & IoC.</p>
+        </a>
+        <a
+          href="conteudo/dia-06-configuracao-e-ambientes.html"
+          class="card day-card"
+        >
+          <span class="badge">Dia 6</span>
+          <h3>Options Pattern</h3>
+          <p>Secrets & Configs.</p>
+        </a>
+
+        <!-- Semana 2: Persistence & LINQ -->
+        <a href="conteudo/dia-07-efcore-code-first.html" class="card day-card">
+          <span class="badge">Dia 7</span>
+          <h3>EF Core Intro</h3>
+          <p>Internals & States.</p>
+        </a>
+        <a
+          href="conteudo/dia-08-efcore-relacionamentos.html"
+          class="card day-card"
+        >
+          <span class="badge">Dia 8</span>
+          <h3>EF Performance</h3>
+          <p>Interceptors & Filters.</p>
+        </a>
+        <a href="conteudo/dia-09-async-avancado.html" class="card day-card">
+          <span class="badge">Dia 9</span>
+          <h3>Async / Await</h3>
+          <p>Thread Pool & Tasks.</p>
+        </a>
+        <a
+          href="conteudo/dia-10-performance-e-erro-async.html"
+          class="card day-card"
+        >
+          <span class="badge">Dia 10</span>
+          <h3>Resilience</h3>
+          <p>Polly & Health Checks.</p>
+        </a>
+        <a href="conteudo/dia-11-linq-internals.html" class="card day-card">
+          <span class="badge">Dia 11</span>
+          <h3>LINQ Internals</h3>
+          <p>Yield & Iterators.</p>
+        </a>
+        <a href="conteudo/dia-12-linq-expressions.html" class="card day-card">
+          <span class="badge">Dia 12</span>
+          <h3>Expression Trees</h3>
+          <p>O Tradutor SQL do LINQ.</p>
+        </a>
+        <a href="conteudo/dia-13-linq-performance.html" class="card day-card">
+          <span class="badge">Dia 13</span>
+          <h3>LINQ Performance</h3>
+          <p>PLINQ e Benchmarks.</p>
+        </a>
+        <a href="conteudo/dia-14-linq-operators.html" class="card day-card">
+          <span class="badge">Dia 14</span>
+          <h3>LINQ Operators</h3>
+          <p>Operadores Complexos.</p>
+        </a>
+        <a href="conteudo/dia-15-clean-arch-domain.html" class="card day-card">
+          <span class="badge">Dia 15</span>
+          <h3>CA: Domain</h3>
+          <p>Entidades e Regras Puras.</p>
+        </a>
+        <a href="conteudo/dia-16-clean-arch-app.html" class="card day-card">
+          <span class="badge">Dia 16</span>
+          <h3>CA: Application</h3>
+          <p>Use Cases e DTOs.</p>
+        </a>
+        <a href="conteudo/dia-17-clean-arch-infra.html" class="card day-card">
+          <span class="badge">Dia 17</span>
+          <h3>CA: Infra & Web</h3>
+          <p>Adapters e Dependências.</p>
+        </a>
+
+        <!-- Semana 3: SOLID & Patterns -->
+        <a href="conteudo/dia-18-solid-so.html" class="card day-card">
+          <span class="badge">Dia 18</span>
+          <h3>SOLID: S & O</h3>
+          <p>Responsabilidade e Extensão.</p>
+        </a>
+        <a href="conteudo/dia-19-solid-li.html" class="card day-card">
+          <span class="badge">Dia 19</span>
+          <h3>SOLID: L & I</h3>
+          <p>Substituição e Interfaces.</p>
+        </a>
+        <a href="conteudo/dia-20-solid-d.html" class="card day-card">
+          <span class="badge">Dia 20</span>
+          <h3>SOLID: D</h3>
+          <p>Inversão de Dependência.</p>
+        </a>
+        <a href="conteudo/dia-21-repository-pattern.html" class="card day-card">
+          <span class="badge">Dia 21</span>
+          <h3>Repository</h3>
+          <p>Abstração de Persistência.</p>
+        </a>
+        <a href="conteudo/dia-22-unit-of-work.html" class="card day-card">
+          <span class="badge">Dia 22</span>
+          <h3>Unit of Work</h3>
+          <p>Consistência e Transação.</p>
+        </a>
+        <a href="conteudo/dia-23-generic-repository.html" class="card day-card">
+          <span class="badge">Dia 23</span>
+          <h3>Generic Repo</h3>
+          <p>Eficiência vs Reuso.</p>
+        </a>
+
+        <!-- Semana 4: CQRS & Resilience -->
+        <a href="conteudo/dia-24-cqrs-theory.html" class="card day-card">
+          <span class="badge">Dia 24</span>
+          <h3>CQRS Theory</h3>
+          <p>Leitura vs Escrita.</p>
+        </a>
+        <a href="conteudo/dia-25-mediatr-impl.html" class="card day-card">
+          <span class="badge">Dia 25</span>
+          <h3>MediatR</h3>
+          <p>Desacoplamento de Ações.</p>
+        </a>
+        <a href="conteudo/dia-26-pipeline-behaviors.html" class="card day-card">
+          <span class="badge">Dia 26</span>
+          <h3>Pipelines</h3>
+          <p>Validation & Logging.</p>
+        </a>
+        <a href="conteudo/dia-27-valid-basic.html" class="card day-card">
+          <span class="badge">Dia 27</span>
+          <h3>Fluent Valid I</h3>
+          <p>Regras Básicas.</p>
+        </a>
+        <a href="conteudo/dia-28-valid-adv.html" class="card day-card">
+          <span class="badge">Dia 28</span>
+          <h3>Fluent Valid II</h3>
+          <p>Regras de Domínio.</p>
+        </a>
+        <a href="conteudo/dia-29-error-handling.html" class="card day-card">
+          <span class="badge">Dia 29</span>
+          <h3>Global Errors</h3>
+          <p>IExceptionHandler .NET 8.</p>
+        </a>
+        <a href="conteudo/dia-30-standardization.html" class="card day-card">
+          <span class="badge">Dia 30</span>
+          <h3>Standardization</h3>
+          <p>Problem Details RFC.</p>
+        </a>
+      </div>
+
+      <footer class="status-footer" style="margin-top: 80px">
+        <p>&copy; 2025 - Preparação para Mercado Americano</p>
+      </footer>
+    </div>
+  </body>
+</html>

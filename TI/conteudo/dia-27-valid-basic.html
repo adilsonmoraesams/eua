@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 27: FluentValidation Basic - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Robustness: Validation</div>
+        <h1>Dia 27: FluentValidation Fundamentals</h1>
+        <p class="intro">
+          A primeira defesa do seu sistema. Aprenda a garantir a qualidade dos
+          dados de entrada com uma sintaxe fluida, testável e desacoplada.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. O Fim do Caos nos Atributos</h2>
+        <p>
+          Remova a lógica de validação dos seus DTOs. O FluentValidation permite
+          criar regras complexas em classes separadas, facilitando a manutenção
+          e a reutilização.
+        </p>
+        <pre><code class="csharp">RuleFor(x => x.Email).NotEmpty().EmailAddress();</code></pre>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. Validadores Autônomos</h2>
+        <div class="callout tip">
+          <strong>Clean Code</strong>
+          Seu validador é uma classe independente. Isso significa que você pode
+          testá-la isoladamente sem precisar subir toda a API ou o Banco de
+          Dados.
+        </div>
+      </section>
+
+      <footer class="status-footer">
+        <p>
+          Próximo Passo: <strong>Advanced Validation & Database Checks</strong>
+        </p>
+        <p><span class="checkbox"></span> Status: Designing</p>
+      </footer>
+    </div>
+  </body>
+</html>

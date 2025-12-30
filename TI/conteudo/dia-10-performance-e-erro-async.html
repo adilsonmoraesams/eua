@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 10: Stability & Resilience - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Enterprise Stability</div>
+        <h1>Dia 10: Estabilidade de Nível Enterprise</h1>
+        <p class="intro">
+          Finalize seu primeiro ciclo aprendendo a construir aplicações
+          inquebráveis usando padrões de resiliência, monitoramento avançado e
+          observabilidade.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. Os Pilares da Resiliência</h2>
+        <p>
+          Em sistemas distribuídos, a falha é certa. A resiliência é como você
+          lida com ela usando padrões como <strong>Retry</strong>,
+          <strong>Circuit Breaker</strong> e <strong>Timeout</strong>.
+        </p>
+        <div class="card-grid">
+          <div
+            class="card"
+            style="
+              background: rgba(255, 255, 255, 0.03);
+              padding: 15px;
+              border-radius: 12px;
+            "
+          >
+            <h4 style="color: #60a5fa">Retry</h4>
+            <p style="font-size: 0.85rem">
+              Tenta novamente após falhas transientes de rede.
+            </p>
+          </div>
+          <div
+            class="card"
+            style="
+              background: rgba(255, 255, 255, 0.03);
+              padding: 15px;
+              border-radius: 12px;
+            "
+          >
+            <h4 style="color: #60a5fa">Circuit Breaker</h4>
+            <p style="font-size: 0.85rem">
+              Interrompe chamadas a serviços que estão fora do ar.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. Observabilidade Digital</h2>
+        <p>
+          Monitorar a saúde da sua aplicação é vital. O .NET 8 facilita a
+          implementação de <strong>Health Checks</strong> e
+          <strong>Structured Logging</strong> para análise em tempo real.
+        </p>
+        <pre><code class="csharp">app.MapHealthChecks("/health");</code></pre>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>3. Global Exception Handling</h2>
+        <div class="callout tip">
+          <strong>Modern Architecture</strong>
+          Substitua middlewares complexos pela nova interface
+          <span class="code-inline">IExceptionHandler</span> do .NET 8,
+          centralizando o controle de erros de forma elegante.
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>🎓 Microsoft Academy / Learn</h2>
+        <div
+          class="card-grid"
+          style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))"
+        >
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/core/resilience/http-resilience"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Resilience</h3>
+            <p>Implementando resiliência em apps HTTP.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/aspnet/core/fundamentals/logging/"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Monitoring</h3>
+            <p>Gerenciando e monitorando apps ASP.NET Core.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/core/diagnostics/distributed-tracing"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Telemetry</h3>
+            <p>Mensuração e rastreabilidade moderna com OpenTelemetry.</p>
+          </a>
+        </div>
+      </section>
+
+      <footer class="status-footer">
+        <p>
+          Fim da Fase 1: <strong>Advanced Foundations Concluído!</strong> 🚀
+        </p>
+        <p><span class="checkbox"></span> Status: Módulo Finalizado</p>
+      </footer>
+    </div>
+  </body>
+</html>

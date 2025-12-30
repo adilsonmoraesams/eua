@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 21-23: Repository & UoW - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Persistence Patterns</div>
+        <h1>Dia 21-23: Repository e Unit of Work</h1>
+        <p class="intro">
+          Aprenda a desacoplar sua lógica de negócio da tecnologia de banco de
+          dados, facilitando testes e garantindo integridade com transações
+          centralizadas.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. O Repositório Profissional</h2>
+        <p>
+          O repositório age como uma coleção de objetos de domínio. Ele esconde
+          a complexidade do SQL ou do EF Core por trás de uma interface simples.
+        </p>
+        <pre><code class="csharp">public interface IOrderRepository : IGenericRepository&lt;Order&gt; { ... }</code></pre>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. Unit of Work (Integridade)</h2>
+        <div class="callout tip">
+          <strong>Transação Única</strong>
+          O Unit of Work agrupa múltiplos repositórios. Isso garante que se uma
+          operação falhar, tudo seja revertido (Rollback), mantendo a
+          consistência dos dados.
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>3. O Debate: EF Core vs Patterns</h2>
+        <p>
+          Em projetos pequenos, o padrão pode ser excessivo (Anemic Domain). Em
+          grandes ERPs, ele é vital para a manutenção e evolução do sistema.
+        </p>
+      </section>
+
+      <footer class="status-footer">
+        <p>Próximo Passo: <strong>CQRS with MediatR</strong></p>
+        <p><span class="checkbox"></span> Status: Pendente</p>
+      </footer>
+    </div>
+  </body>
+</html>

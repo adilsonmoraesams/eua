@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 11-14: LINQ Masterclass - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Data Engineering</div>
+        <h1>Dia 11-14: LINQ Masterclass - Performance</h1>
+        <p class="intro">
+          Domine o motor de consultas do .NET. Aprenda a diferença vital entre
+          IQueryable e IEnumerable e como evitar os erros de performance que
+          travam grandes sistemas.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. Deferred Execution</h2>
+        <p>
+          O LINQ é inteligente. Ele só executa a consulta no momento em que os
+          dados são realmente necessários (Iteração ou Materialização).
+        </p>
+        <div class="callout warning">
+          <strong>Multiple Enumeration</strong>
+          Evite rodar a mesma consulta várias vezes. Se for usar os dados em
+          mais de um lugar, use <span class="code-inline">.ToList()</span>.
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. IQueryable vs IEnumerable</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Característica</th>
+              <th>IEnumerable</th>
+              <th>IQueryable</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Onde filtra?</strong></td>
+              <td>Memória (C#)</td>
+              <td>Banco de Dados (SQL)</td>
+            </tr>
+            <tr>
+              <td><strong>Uso Ideal</strong></td>
+              <td>Coleções locais</td>
+              <td>Entity Framework Core</td>
+            </tr>
+            <tr>
+              <td><strong>Tráfego</strong></td>
+              <td>Alto (Busca tudo)</td>
+              <td>Baixo (Busca o filtro)</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>3. Expression Trees</h2>
+        <p>
+          Descubra como o C# "traduz" suas lambdas para comandos SQL nativos
+          através de árvores sintáticas que descrevem a intenção da sua busca.
+        </p>
+        <pre><code class="csharp">query.Where(u => u.Active); // Transforma em WHERE Active = 1</code></pre>
+      </section>
+
+      <footer class="status-footer">
+        <p>Próximo Passo: <strong>Clean Architecture Mastery</strong></p>
+        <p><span class="checkbox"></span> Status: Pendente</p>
+      </footer>
+    </div>
+  </body>
+</html>

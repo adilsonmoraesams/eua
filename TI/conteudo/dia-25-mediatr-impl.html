@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 25: MediatR Implementation - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Implementation: Mediator</div>
+        <h1>Dia 25: MediatR Masterclass</h1>
+        <p class="intro">
+          Diga adeus às Controllers obesas. Aprenda a usar o padrão Mediator
+          para desacoplar seus componentes e criar código modular e testável.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. O Mediador de Mensagens</h2>
+        <p>
+          Seus componentes não precisam se conhecer. Eles apenas enviam
+          "envelopes" (Requests) e o MediatR garante que eles cheguem ao
+          destinatário correto (Handlers).
+        </p>
+        <pre><code class="csharp">var result = await _mediator.Send(new GetUserQuery(id));</code></pre>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. Organização por Features</h2>
+        <div class="callout tip">
+          <strong>Modern Architecture</strong>
+          Em vez de agrupar por "Controllers" ou "Services", agrupe seu código
+          por funcionalidade real. O MediatR torna isso natural e organizado.
+        </div>
+      </section>
+
+      <footer class="status-footer">
+        <p>
+          Próximo Passo:
+          <strong>Pipeline Behaviors (The Power Features)</strong>
+        </p>
+        <p><span class="checkbox"></span> Status: Designing</p>
+      </footer>
+    </div>
+  </body>
+</html>

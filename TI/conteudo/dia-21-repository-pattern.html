@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 21: Repository Pattern - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Persistence: Abstraction</div>
+        <h1>Dia 21: Repository Pattern</h1>
+        <p class="intro">
+          Separe sua lógica de negócio da tecnologia de banco de dados. Crie
+          sistemas fáceis de testar e prontos para qualquer mudança tecnológica.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. Por que usar Repositórios?</h2>
+        <p>
+          Em sistemas profissionais, o Banco de Dados é um "detalhe". O
+          repositório finge que seus dados são apenas uma coleção em memória,
+          protegendo o Domínio de termos técnicos como SQL ou LINQ do EF.
+        </p>
+        <div class="card-grid">
+          <div class="card">
+            <h4>Testabilidade</h4>
+            <p style="font-size: 0.85rem">
+              Substitua o banco por dados fictícios (Mocks) instantaneamente nos
+              testes unitários.
+            </p>
+          </div>
+          <div class="card">
+            <h4>Manutenibilidade</h4>
+            <p style="font-size: 0.85rem">
+              Centralize todas as consultas em um único lugar, facilitando
+              otimizações futuras.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. O Contrato de Dados</h2>
+        <pre><code class="csharp">public interface IProductRepository {
+    Task&lt;Product&gt; GetByIdAsync(Guid id);
+    void Add(Product product);
+}</code></pre>
+      </section>
+
+      <footer class="status-footer">
+        <p>Próximo Passo: <strong>Unit of Work (Transações)</strong></p>
+        <p><span class="checkbox"></span> Status: Designing</p>
+      </footer>
+    </div>
+  </body>
+</html>

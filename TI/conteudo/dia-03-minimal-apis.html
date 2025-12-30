@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 3: Minimal APIs Fundamentals - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Performance Engineering</div>
+        <h1>Dia 3: Minimal APIs - O Motor de Alta Performance</h1>
+        <p class="intro">
+          Descubra como o .NET 8 otimiza o roteamento e o binding de parâmetros
+          para entregar performance de nível mundial em microserviços.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. Request Delegate vs Reflection</h2>
+        <p>
+          Diferente do MVC clássico, as Minimal APIs eliminam o uso extensivo de
+          Reflexão em tempo de execução, processando as rotas através de
+          delegados compilados no boot da aplicação.
+        </p>
+        <div class="callout tip">
+          <strong>Resultado Prático</strong>
+          Menor latência na primeira requisição e redução drástica no consumo de
+          memória em ambientes de container (Docker).
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. Hierarquia de Parameter Binding</h2>
+        <p>
+          O .NET 8 possui uma inteligência nata para decidir de onde extrair os
+          dados da sua requisição:
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Prioridade</th>
+              <th>Fonte</th>
+              <th>Exemplo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Rota (Route)</td>
+              <td><span class="code-inline">/users/{id}</span></td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Query String</td>
+              <td><span class="code-inline">?name=John</span></td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Body (JSON)</td>
+              <td>Complex Objects</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Injeção (DI)</td>
+              <td>Interfaces registradas</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>3. Documentação Integrada</h2>
+        <p>
+          Mesmo sem classes massivas, suas APIs são totalmente documentadas
+          usando metadados fluídos compatíveis com Swagger e OpenAPI.
+        </p>
+        <pre><code class="csharp">app.MapGet("/api", () => "OK").WithOpenApi();</code></pre>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>🎓 Microsoft Academy / Learn</h2>
+        <div
+          class="card-grid"
+          style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))"
+        >
+          <a
+            href="https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Minimal Intro</h3>
+            <p>Conceitos fundamentais de Minimal APIs.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/aspnet/core/tutorials/minimal-web-api"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Quick Tutorial</h3>
+            <p>Crie sua primeira API em minutos.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis/quick-reference"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Quick Ref</h3>
+            <p>Guia rápido de sintaxe e comandos.</p>
+          </a>
+        </div>
+      </section>
+
+      <footer class="status-footer">
+        <p>Próximo Passo: <strong>Minimal API Advanced Patterns</strong></p>
+        <p><span class="checkbox"></span> Status do dia: Pendente</p>
+      </footer>
+    </div>
+  </body>
+</html>

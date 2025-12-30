@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 16: CA Application Layer - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Architecture Layer: Orchestration</div>
+        <h1>Dia 16: A Camada Application</h1>
+        <p class="intro">
+          Onde a mágica acontece. Aprenda como transformar dados de entrada em
+          ações concretas que orquestram o domínio.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. Casos de Uso (Use Cases)</h2>
+        <p>
+          Representam exatamente o que o usuário pode fazer no sistema. Eles não
+          contêm lógica de negócio, mas orquestram como ela deve rodar.
+        </p>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. DTOs: O Contrato de Dados</h2>
+        <div class="card" style="background: rgba(255, 255, 255, 0.03)">
+          <h4 style="color: #4ade80; margin-top: 0">Isolamento de Contrato</h4>
+          <p style="font-size: 0.85rem">
+            O DTO é a pele da sua aplicação. Ele protege o coração (Domínio) de
+            mudanças súbitas nas interfaces externas.
+          </p>
+        </div>
+        <pre><code class="csharp">public record CreateProductRequest(string Name, decimal Price);</code></pre>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>🎓 Microsoft Academy / Learn</h2>
+        <div
+          class="card-grid"
+          style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))"
+        >
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/ddd-oriented-microservice#the-application-layer"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">App Layer</h3>
+            <p>Implementando a camada de aplicação em microserviços.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/aspnet/core/web-api/action-return-types"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">DTO & Results</h3>
+            <p>Retorno de ações e transferência de dados em APIs.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/common-web-application-architectures#clean-architecture"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Clean Arch</h3>
+            <p>Visão geral da Microsoft sobre Clean Architecture.</p>
+          </a>
+        </div>
+      </section>
+
+      <footer class="status-footer">
+        <p>
+          Próximo Passo: <strong>Infrastructure & Dependency Injection</strong>
+        </p>
+        <p><span class="checkbox"></span> Status: Designing</p>
+      </footer>
+    </div>
+  </body>
+</html>

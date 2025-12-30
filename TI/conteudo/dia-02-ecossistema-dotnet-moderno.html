@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 2: Ecossistema Moderno - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Ecosystem Mastery</div>
+        <h1>Dia 2: Domínio do Ecossistema Moderno</h1>
+        <p class="intro">
+          Saiba como os projetos profissionais são estruturados, domine a CLI
+          para automação e entenda o motor de compilação MSBuild.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. SDK-Style: Simplicidade e Poder</h2>
+        <p>
+          O novo formato do <span class="code-inline">.csproj</span> eliminou
+          milhares de linhas de ruído, permitindo globbing automático de
+          arquivos e gestão simplificada de dependências transitivas.
+        </p>
+        <pre><code class="xml">&lt;Project Sdk="Microsoft.NET.Sdk.Web"&gt;
+  &lt;TargetFramework&gt;net8.0&lt;/TargetFramework&gt;
+&lt;/Project&gt;</code></pre>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. CLI: O Superpoder do Dev</h2>
+        <div class="card-grid">
+          <div
+            class="card"
+            style="
+              background: rgba(255, 255, 255, 0.03);
+              padding: 20px;
+              border-radius: 12px;
+            "
+          >
+            <h3 style="color: #60a5fa">dotnet watch</h3>
+            <p>
+              Ativa o <strong>Hot Reload</strong>. Suas alterações de código
+              refletem no app em execução instantaneamente.
+            </p>
+          </div>
+          <div
+            class="card"
+            style="
+              background: rgba(255, 255, 255, 0.03);
+              padding: 20px;
+              border-radius: 12px;
+            "
+          >
+            <h3 style="color: #60a5fa">dotnet sln</h3>
+            <p>
+              Gerencia soluções complexas com múltiplos projetos de forma
+              organizada e profissional.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>3. MSBuild: A Máquina de Build</h2>
+        <p>
+          O MSBuild é o motor por trás de cada comando de compilação. Entender o
+          conceito de <strong>Targets</strong> e <strong>Tasks</strong> é
+          fundamental para configurar pipelines de CI/CD no futuro.
+        </p>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>4. Referências de Automação</h2>
+        <div class="card-grid">
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/core/tools/"
+            target="_blank"
+            class="card"
+            style="text-decoration: none"
+          >
+            <h3>📖 CLI Reference</h3>
+            <p>A lista definitiva de comandos para dominar o terminal .NET.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/visualstudio/msbuild/msbuild-concepts"
+            target="_blank"
+            class="card"
+            style="text-decoration: none"
+          >
+            <h3>⚙️ MSBuild Concepts</h3>
+            <p>
+              Como o motor de compilação decide o que e quando compilar suas
+              ferramentas.
+            </p>
+          </a>
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>🎓 Microsoft Academy / Learn</h2>
+        <div
+          class="card-grid"
+          style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))"
+        >
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/core/basics"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Fundamentals</h3>
+            <p>Conceitos base do .NET Core moderno.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-8"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">What's New</h3>
+            <p>Novidades e mudanças no .NET 8.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/core/sdk"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">SDK Guide</h3>
+            <p>Domine as ferramentas do .NET SDK.</p>
+          </a>
+        </div>
+      </section>
+
+      <footer class="status-footer">
+        <p>Próximo Passo: <strong>Minimal APIs Fundamentals</strong></p>
+        <p><span class="checkbox"></span> Status do dia: Pendente</p>
+      </footer>
+    </div>
+  </body>
+</html>

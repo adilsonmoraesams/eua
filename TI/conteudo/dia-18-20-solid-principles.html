@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 18-20: SOLID Principles - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Engineering Excellence</div>
+        <h1>Dia 18-20: SOLID Principles - Engenharia Sênior</h1>
+        <p class="intro">
+          Não é apenas teoria, é a base para o código sustentável. Domine os 5
+          princípios que definem um desenvolvedor de elite.
+        </p>
+      </header>
+
+      <hr />
+
+      <div class="card-grid" style="grid-template-columns: 1fr">
+        <div class="card" style="background: rgba(96, 165, 250, 0.05)">
+          <h3>S - Responsabilidade Única</h3>
+          <p>
+            Uma classe deve ter apenas um motivo para mudar. Separe lógica de
+            persistência de lógica de validação.
+          </p>
+        </div>
+        <div class="card" style="background: rgba(251, 191, 36, 0.05)">
+          <h3>O - Aberto / Fechado</h3>
+          <p>
+            Extensível para novas funções, mas protegida contra mudanças no
+            código que já funciona.
+          </p>
+        </div>
+        <div class="card" style="background: rgba(74, 222, 128, 0.05)">
+          <h3>L - Substituição de Liskov</h3>
+          <p>
+            Subclasses devem ser substituíveis pelas suas classes base sem
+            surpresas.
+          </p>
+        </div>
+        <div class="card" style="background: rgba(167, 139, 250, 0.05)">
+          <h3>I - Segregação de Interface</h3>
+          <p>
+            Crie interfaces pequenas e específicas. Não force o cliente a
+            implementar o que ele não usa.
+          </p>
+        </div>
+        <div class="card" style="background: rgba(248, 113, 113, 0.05)">
+          <h3>D - Inversão de Dependência</h3>
+          <p>
+            Dependa de abstrações (Interfaces), não de implementações concretas.
+          </p>
+        </div>
+      </div>
+
+      <footer class="status-footer" style="margin-top: 40px">
+        <p>
+          Próximo Passo:
+          <strong>Persistence Patterns (Repository/Unit of Work)</strong>
+        </p>
+        <p><span class="checkbox"></span> Status: Pendente</p>
+      </footer>
+    </div>
+  </body>
+</html>

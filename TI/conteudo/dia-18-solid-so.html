@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 18: SOLID - S & O - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">SOLID: Foundations</div>
+        <h1>Dia 18: S & O Masterclass</h1>
+        <p class="intro">
+          Comece pela base. Entenda como criar classes de propósito único e
+          sistemas que aceitam novas funções sem quebrar o que já existe.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. S - Responsabilidade Única</h2>
+        <p>
+          Se sua classe faz muitas coisas, ela falhará em todas. Divida seu
+          código para que cada componente tenha apenas um motivo para mudar.
+        </p>
+        <div class="callout tip">
+          <strong>SRP Check</strong>
+          Consigo explicar o que essa classe faz sem usar a palavra "E"?
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. O - Aberto / Fechado</h2>
+        <div
+          class="card"
+          style="
+            background: rgba(96, 165, 250, 0.05);
+            border: 1px solid #60a5fa;
+          "
+        >
+          <h4 style="color: #60a5fa; margin-top: 0">Arquitetura Extensível</h4>
+          <p style="font-size: 0.85rem">
+            Use interfaces para definir comportamentos. Quando precisar de uma
+            nova regra, crie uma nova classe em vez de alterar o código antigo.
+          </p>
+        </div>
+      </section>
+
+      <footer class="status-footer">
+        <p>Próximo Passo: <strong>Liskov & Interface Segregation</strong></p>
+        <p><span class="checkbox"></span> Status: Designing</p>
+      </footer>
+    </div>
+  </body>
+</html>

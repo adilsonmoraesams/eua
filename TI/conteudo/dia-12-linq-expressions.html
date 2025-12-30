@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 12: Expression Trees - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Advanced Engine</div>
+        <h1>Dia 12: Expression Trees</h1>
+        <p class="intro">
+          Como o .NET transforma C# em SQL? Aprenda a diferença vital entre
+          código compilado e árvores de dados que descrevem lógica.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. Func vs Expression</h2>
+        <div class="card-grid">
+          <div class="card">
+            <h4 style="color: #4ade80">Func&lt;T&gt;</h4>
+            <p style="font-size: 0.85rem">
+              Delegado compilado. Pronto para ser executado pela CPU em memória.
+            </p>
+          </div>
+          <div class="card" style="border: 1px solid #60a5fa">
+            <h4 style="color: #60a5fa">Expression&lt;Func&lt;T&gt;&gt;</h4>
+            <p style="font-size: 0.85rem">
+              Estrutura de dados. Pode ser lida pelo EF Core para gerar
+              consultas SQL.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. Anatomia da Árvore</h2>
+        <p>
+          Cada nó da árvore representa uma operação (Adição, Comparação,
+          parâmetro). O Provedor de Dados (SQL Server, PostgreSQL) percorre
+          esses nós para escrever a query.
+        </p>
+        <pre><code class="csharp">x => x.Price > 100 // Tree: Parameter(x) -> Op(Greater) -> Const(100)</code></pre>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>🎓 Microsoft Academy / Learn</h2>
+        <div
+          class="card-grid"
+          style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))"
+        >
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/expression-trees/"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Expression Trees</h3>
+            <p>Conceitos avançados de árvores de expressão.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/api/system.linq.iqueryable"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">IQueryable</h3>
+            <p>Entenda a interface por trás do LINQ to SQL.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/expression-trees/expression-trees-execution"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Execution</h3>
+            <p>Como o .NET executa árvores de expressão.</p>
+          </a>
+        </div>
+      </section>
+
+      <footer class="status-footer">
+        <p>Próximo Passo: <strong>High-Performance LINQ & PLINQ</strong></p>
+        <p><span class="checkbox"></span> Status: Mastered</p>
+      </footer>
+    </div>
+  </body>
+</html>

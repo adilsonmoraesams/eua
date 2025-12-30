@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 15: CA Domain Layer - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Architecture Layer: Core</div>
+        <h1>Dia 15: A Camada de Domínio</h1>
+        <p class="intro">
+          O coração sagrado do seu software. Aprenda a proteger suas regras de
+          negócio de frameworks e tecnologias voláteis.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. Entidades vs Value Objects</h2>
+        <div class="card-grid">
+          <div class="card">
+            <h4 style="color: #60a5fa">Entities</h4>
+            <p style="font-size: 0.85rem">
+              Objetos com identidade única (ID). Ex: <strong>User</strong>,
+              <strong>Invoice</strong>.
+            </p>
+          </div>
+          <div class="card">
+            <h4 style="color: #60a5fa">Value Objects</h4>
+            <p style="font-size: 0.85rem">
+              Objetos definidos por seus valores. Ex: <strong>Address</strong>,
+              <strong>Money</strong>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. Domínio Puro e Independente</h2>
+        <p>
+          Sua lógica de negócio deve ser escrita em C# puro (POCOs), sem
+          dependências de pacotes NuGet de banco de dados ou web.
+        </p>
+        <div class="callout tip">
+          <strong>Failure to do this</strong>
+          Se o seu domínio depende do EF Core, parabéns: você criou um sistema
+          difícil de testar e impossível de migrar sem dor.
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>🎓 Microsoft Academy / Learn</h2>
+        <div
+          class="card-grid"
+          style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))"
+        >
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/common-web-application-architectures"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Arch Patterns</h3>
+            <p>Padrões comuns de arquitetura web em .NET.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/ddd-oriented-microservice"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">DDD Design</h3>
+            <p>Design orientado a domínio para microserviços.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/microservice-domain-model"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Domain Models</h3>
+            <p>Implementando entidades e objetos de valor.</p>
+          </a>
+        </div>
+      </section>
+
+      <footer class="status-footer">
+        <p>Próximo Passo: <strong>The Application Layer (Use Cases)</strong></p>
+        <p><span class="checkbox"></span> Status: Designing</p>
+      </footer>
+    </div>
+  </body>
+</html>

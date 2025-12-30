@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 24-26: CQRS & MediatR - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Advanced Web Architecture</div>
+        <h1>Dia 24-26: CQRS e MediatR Masterclass</h1>
+        <p class="intro">
+          Adeus Controllers gigantes. Aprenda o padrão de desacoplamento de
+          elite usado para escalar microserviços e simplificar a lógica de
+          negócio.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. CQRS: Segregação de Poder</h2>
+        <div class="card-grid">
+          <div class="card" style="background: rgba(248, 113, 113, 0.1)">
+            <h3 style="color: #f87171">Commands</h3>
+            <p>
+              Ações que alteram o sistema. Foco em Regras de Negócio e
+              Persistência.
+            </p>
+          </div>
+          <div class="card" style="background: rgba(96, 165, 250, 0.1)">
+            <h3 style="color: #60a5fa">Queries</h3>
+            <p>
+              Ações de leitura rápida. Foco em performance e projeções de dados.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. MediatR e Pipeline Behaviors</h2>
+        <p>
+          O <strong>MediatR</strong> limpa suas controllers, transformando
+          chamadas diretas em mensagens processadas por Handlers independentes.
+          Use **Behaviors** para Cross-cutting concerns.
+        </p>
+        <ul>
+          <li>
+            <strong>Logging Behavior</strong>: Registro automático de cada ação.
+          </li>
+          <li>
+            <strong>Validation Behavior</strong>: Valida o comando antes de
+            processar.
+          </li>
+        </ul>
+      </section>
+
+      <footer class="status-footer" style="margin-top: 40px">
+        <p>Próximo Passo: <strong>Professional Validation & Errors</strong></p>
+        <p><span class="checkbox"></span> Status: Pendente</p>
+      </footer>
+    </div>
+  </body>
+</html>

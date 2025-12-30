@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 19: SOLID - L & I - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">SOLID: Contracts</div>
+        <h1>Dia 19: L & I Masterclass</h1>
+        <p class="intro">
+          Domine os contratos entre seus objetos. Aprenda a não forçar
+          comportamentos e a criar interfaces granulares e eficientes.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. L - Substituição de Liskov</h2>
+        <p>
+          Sua subclasse nunca deve quebrar a expectativa da classe base. O
+          comportamento deve ser consistente em toda a hierarquia.
+        </p>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. I - Segregação de Interface</h2>
+        <div
+          class="card"
+          style="
+            background: rgba(167, 139, 250, 0.05);
+            border: 1px solid #a78bfa;
+          "
+        >
+          <h4 style="color: #a78bfa; margin-top: 0">Lean Interfaces</h4>
+          <p style="font-size: 0.85rem">
+            Interfaces gordas geram dependências inúteis. Quebre-as em pedaços
+            pequenos que resolvam problemas específicos.
+          </p>
+        </div>
+        <pre><code class="csharp">// Interface Segregation
+public interface IPrinter { void Print(); }
+public interface IScanner { void Scan(); }</code></pre>
+      </section>
+
+      <footer class="status-footer">
+        <p>Próximo Passo: <strong>Dependency Inversion (D)</strong></p>
+        <p><span class="checkbox"></span> Status: Designing</p>
+      </footer>
+    </div>
+  </body>
+</html>

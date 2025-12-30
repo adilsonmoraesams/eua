@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 9: Async Engineering - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Advanced Runtime Engineering</div>
+        <h1>Dia 9: Async/Await Deep Dive - Anatomia da Escalabilidade</h1>
+        <p class="intro">
+          Entenda a máquina de estados, o gerenciamento do Thread Pool e como o
+          .NET 8 utiliza IO Completion Ports para atingir performance extrema.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. State Machine: O Código "Picotado"</h2>
+        <p>
+          O compilador transforma seu código assíncrono em uma estrutura
+          complexa que permite liberar a thread no momento exato do
+          <span class="code-inline">await</span>, retomando o trabalho assim que
+          o recurso estiver pronto.
+        </p>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. Task vs. ValueTask</h2>
+        <p>
+          Em sistemas de alta frequência, cada alocação no Heap importa. Aprenda
+          quando usar a estrutura
+          <span class="code-inline">ValueTask</span> para reduzir a pressão
+          sobre o Garbage Collector.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Recurso</th>
+              <th>Task (Class)</th>
+              <th>ValueTask (Struct)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Alocação</strong></td>
+              <td>Heap (Custa GC)</td>
+              <td>Stack (Custo Zero)</td>
+            </tr>
+            <tr>
+              <td><strong>Uso Ideal</strong></td>
+              <td>Padão I/O.</td>
+              <td>Resultados imediatos/frequentes.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>3. Concorrência Moderna</h2>
+        <div class="callout tip">
+          <strong>Parallel.ForEachAsync</strong>
+          Lançado no .NET 6, este comando é a forma definitiva de orquestrar
+          centenas de tarefas assíncronas em paralelo com controle total do grau
+          de paralelismo.
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>🎓 Microsoft Academy / Learn</h2>
+        <div
+          class="card-grid"
+          style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))"
+        >
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Async C#</h3>
+            <p>Domine o async/await da linguagem.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/standard/asynchronous-programming-patterns/task-based-asynchronous-pattern-tap"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">TAP Pattern</h3>
+            <p>O padrão padrão de concorrência no .NET.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.parallel.foreachasync"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Concurrency</h3>
+            <p>Processamento paralelo moderno em .NET.</p>
+          </a>
+        </div>
+      </section>
+
+      <footer class="status-footer">
+        <p>
+          Próximo Passo: <strong>Stability, Resilience & Observability</strong>
+        </p>
+        <p><span class="checkbox"></span> Status do dia: Pendente</p>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 4: Minimal APIs PRO - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Architecture Patterns</div>
+        <h1>Dia 4: Minimal APIs PRO - Interceptores e Resiliência</h1>
+        <p class="intro">
+          Saiba como construir APIs robustas e fáceis de manter usando Endpoint
+          Filters, Validação centralizada e o padrão internacional Problem
+          Details.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. Middleware vs. Endpoint Filter</h2>
+        <p>
+          Entender onde colocar sua lógica é crucial para a performance.
+          Enquanto o <strong>Middleware</strong> atua globalmente, o
+          <strong>Endpoint Filter</strong> tem acesso total aos argumentos do
+          seu método.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Recurso</th>
+              <th>Middleware</th>
+              <th>Endpoint Filter</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Escopo</strong></td>
+              <td>Global</td>
+              <td>Específico da Rota</td>
+            </tr>
+            <tr>
+              <td><strong>Acesso</strong></td>
+              <td>HttpContext</td>
+              <td>Contexto + Argumentos</td>
+            </tr>
+            <tr>
+              <td><strong>Uso</strong></td>
+              <td>Segurança / CORS</td>
+              <td>Validação / Business Logic</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. Validação Centralizada</h2>
+        <p>
+          O uso de <span class="code-inline">IEndpointFilter</span> em conjunto
+          com o <strong>FluentValidation</strong> permite remover toda a lógica
+          de validação de dentro dos seus endpoints, mantendo-os "Magros" e
+          focados em ação.
+        </p>
+        <pre><code class="csharp">app.MapPost("/data", ...).AddEndpointFilter&lt;ValidationFilter&lt;MyDto&gt;&gt;();</code></pre>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>3. Problem Details (RFC 7807)</h2>
+        <div class="callout tip">
+          <strong>Padrão Profissional</strong>
+          APIs modernas não retornam apenas textos de erro. Elas seguem a
+          especificação RFC 7807, fornecendo metadados estruturados que
+          facilitam o debug no Frontend (Angular).
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>🎓 Microsoft Academy / Learn</h2>
+        <div
+          class="card-grid"
+          style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))"
+        >
+          <a
+            href="https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis/min-api-filters"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Filters Guide</h3>
+            <p>Implementando filtros em Minimal APIs.</p>
+          </a>
+          <a
+            href="https://docs.fluentvalidation.net/"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">FluentValidation</h3>
+            <p>Documentação oficial da biblioteca de validação.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/aspnet/core/fundamentals/error-handling#problem-details"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Problem Details</h3>
+            <p>Padronização de erros com RFC 7807.</p>
+          </a>
+        </div>
+      </section>
+
+      <footer class="status-footer">
+        <p>Próximo Passo: <strong>Professional Configuration</strong></p>
+        <p><span class="checkbox"></span> Status do dia: Pendente</p>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 14: Complex Operators - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Expert Toolkit</div>
+        <h1>Dia 14: Operadores Complexos</h1>
+        <p class="intro">
+          Aprofunde seus conhecimentos. Domine as ferramentas de manipulação de
+          dados que transformam algoritmos complexos em código elegante e
+          legível.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. SelectMany: Flattening</h2>
+        <p>
+          O operador místico para achatar listas aninhadas. Uma única linha para
+          extrair todos os sub-itens de uma coleção complexa.
+        </p>
+        <pre><code class="csharp">pedidos = clientes.SelectMany(c => c.Pedidos);</code></pre>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. Aggregate & Zip</h2>
+        <div class="card-grid">
+          <div class="card">
+            <h4>Aggregate</h4>
+            <p style="font-size: 0.85rem">
+              Acumule valores para gerar resultados únicos (Saldos, Strings
+              complexas).
+            </p>
+          </div>
+          <div class="card">
+            <h4>Zip</h4>
+            <p style="font-size: 0.85rem">
+              Combine duas coleções independentes pela posição dos itens.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>🎓 Microsoft Academy / Learn</h2>
+        <div
+          class="card-grid"
+          style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))"
+        >
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/linq/standard-query-operators-overview"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Standard Ops</h3>
+            <p>Guia dos operadores padrão de consulta.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/linq/grouping-data"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Grouping</h3>
+            <p>Agrupamento e transformação de dados.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/linq/projections-and-transformations"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Projections</h3>
+            <p>Projeções e transformações complexas.</p>
+          </a>
+        </div>
+      </section>
+
+      <footer class="status-footer">
+        <p>
+          Próximo Passo: <strong>Clean Architecture - The Domain Layer</strong>
+        </p>
+        <p><span class="checkbox"></span> Status: Mastered</p>
+      </footer>
+    </div>
+  </body>
+</html>

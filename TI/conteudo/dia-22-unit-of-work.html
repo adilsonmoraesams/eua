@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 22: Unit of Work - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Persistence: Integrity</div>
+        <h1>Dia 22: Unit of Work</h1>
+        <p class="intro">
+          Garanta a integridade dos seus dados. Aprenda como agrupar múltiplas
+          operações em uma única transação "Tudo ou Nada".
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. O Guardião da Transação</h2>
+        <p>
+          O Unit of Work coordena múltiplos repositórios. Ele garante que se uma
+          parte do processo falhar, nada seja gravado no banco, evitando dados
+          corrompidos ou incompletos.
+        </p>
+        <div class="callout warning">
+          <strong>Atomicidade</strong>
+          Ou todas as mudanças são salvas juntas, ou nenhuma delas é. Este é o
+          fundamento dos sistemas bancários e ERPs.
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. Centralização do Commit</h2>
+        <p>
+          Remova o <span class="code-inline">SaveChanges()</span> dos
+          repositórios e deixe o UoW decidir o momento exato de persistir os
+          dados.
+        </p>
+      </section>
+
+      <footer class="status-footer">
+        <p>Próximo Passo: <strong>Generic Repositories vs Specific</strong></p>
+        <p><span class="checkbox"></span> Status: Designing</p>
+      </footer>
+    </div>
+  </body>
+</html>

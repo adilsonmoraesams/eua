@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 26: Pipeline Behaviors - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Expert Level: Pipelines</div>
+        <h1>Dia 26: Pipeline Behaviors</h1>
+        <p class="intro">
+          Evolua sua arquitetura. Implemente Logging, Validação e Caching de
+          forma global e transparente, mantendo seus Handlers limpos e focados.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. O que são Behaviors?</h2>
+        <p>
+          Middleware para a lógica de negócio. Rode código antes e depois de
+          cada ação sem ferir o princípio DRY.
+        </p>
+        <div class="card-grid">
+          <div class="card">
+            <h4>Logging</h4>
+            <p style="font-size: 0.85rem">
+              Monitore cada comando que atravessa o sistema automaticamente.
+            </p>
+          </div>
+          <div class="card">
+            <h4>Validation</h4>
+            <p style="font-size: 0.85rem">
+              Barre dados inválidos antes mesmo do banco de dados ser
+              consultado.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. Cross-cutting Concerns</h2>
+        <div class="callout serious">
+          <strong>Clean Code</strong>
+          Sua lógica de negócio não deve se preocupar com infraestrutura.
+          Pipelines isolam as preocupações transversais de forma elegante.
+        </div>
+      </section>
+
+      <footer class="status-footer">
+        <p>
+          Fim do Módulo MediatR. Próximo:
+          <strong>Professional Validation</strong>
+        </p>
+        <p><span class="checkbox"></span> Status: Mastered</p>
+      </footer>
+    </div>
+  </body>
+</html>

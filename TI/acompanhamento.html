@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Acompanhamento - Rumo aos EUA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      .progress-table td:nth-child(2) {
+        font-weight: 600;
+      }
+      .status-badge {
+        font-size: 0.7rem;
+        padding: 2px 8px;
+        border-radius: 4px;
+        background: rgba(255, 255, 255, 0.1);
+      }
+      .check {
+        color: var(--accent-color);
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="index.html" class="nav-link">← Voltar para o Índice</a>
+        <h1>📊 Acompanhamento de Progresso</h1>
+        <p class="intro">Seu diário técnico rumo à vaga internacional.</p>
+      </header>
+
+      <h2>🎯 Visão Geral do Percurso</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Mês</th>
+            <th>Status</th>
+            <th>Progresso</th>
+            <th>Objetivo Chave</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Mês 1</td>
+            <td><span class="status-badge">EM ANDAMENTO</span></td>
+            <td>15%</td>
+            <td>API com Clean Architecture</td>
+          </tr>
+          <tr>
+            <td>Mês 2</td>
+            <td><span class="status-badge">PENDENTE</span></td>
+            <td>0%</td>
+            <td>Frontend Angular 17+</td>
+          </tr>
+          <tr>
+            <td>Mês 3</td>
+            <td><span class="status-badge">PENDENTE</span></td>
+            <td>0%</td>
+            <td>Deploy & Cloud (Azure)</td>
+          </tr>
+          <tr>
+            <td>Mês 4</td>
+            <td><span class="status-badge">PENDENTE</span></td>
+            <td>0%</td>
+            <td>Business Modules & Analytics</td>
+          </tr>
+          <tr>
+            <td>Mês 5</td>
+            <td><span class="status-badge">PENDENTE</span></td>
+            <td>0%</td>
+            <td>Testing & Performance</td>
+          </tr>
+          <tr>
+            <td>Mês 6</td>
+            <td><span class="status-badge">PENDENTE</span></td>
+            <td>0%</td>
+            <td>Portfolio & Career Prep</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>📅 MÊS 1: Detalhado</h2>
+      <table class="progress-table">
+        <thead>
+          <tr>
+            <th>Dia</th>
+            <th>Tópico</th>
+            <th>Horas</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Introdução .NET 8</td>
+            <td>2h</td>
+            <td><span class="check">✔</span></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Ecossistema Moderno</td>
+            <td>2h</td>
+            <td><span class="check">✔</span></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Web API Basics</td>
+            <td>2h</td>
+            <td>⬜</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Minimal APIs</td>
+            <td>2h</td>
+            <td>⬜</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>Dependency Injection</td>
+            <td>2h</td>
+            <td>⬜</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>Configuração & LifeCycles</td>
+            <td>2h</td>
+            <td>⬜</td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>Intro EF Core</td>
+            <td>2h</td>
+            <td>⬜</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout important">
+        <strong>Nota do Mentor</strong>
+        <p>
+          A constância de 2 horas por dia é o que separa os amadores dos
+          profissionais de elite. Mantenha o foco!
+        </p>
+      </div>
+
+      <footer class="status-footer">
+        <p>Atualizado em: 29 de Dezembro de 2025</p>
+      </footer>
+    </div>
+  </body>
+</html>

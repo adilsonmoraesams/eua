@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 29: Global Error Handling - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Robustness: Stability</div>
+        <h1>Dia 29: Tratamento de Erro Global</h1>
+        <p class="intro">
+          Domine o caos. Aprenda o novo padrão oficial do .NET 8 para capturar
+          falhas e garantir que seu sistema nunca exponha dados sensíveis aos
+          usuários.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. IExceptionHandler (.NET 8)</h2>
+        <p>
+          Consolide toda a sua lógica de erro em um único ponto estratégico.
+          Mais performance e menos repetição de código try/catch.
+        </p>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. Segurança & Log</h2>
+        <div class="callout serious">
+          <strong>Information Leaks</strong>
+          Nunca envie Stack Traces para o cliente. Use o handler para logar o
+          erro real internamente e devolver apenas o necessário para o frontend.
+        </div>
+      </section>
+
+      <footer class="status-footer">
+        <p>
+          Próximo Passo: <strong>API Standardization (Problem Details)</strong>
+        </p>
+        <p><span class="checkbox"></span> Status: Designing</p>
+      </footer>
+    </div>
+  </body>
+</html>

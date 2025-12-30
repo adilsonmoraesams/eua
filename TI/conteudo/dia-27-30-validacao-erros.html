@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 27-30: Robustness Masterclass - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Enterprise Resilience</div>
+        <h1>Dia 27-30: Validação de Ponta e Resiliência</h1>
+        <p class="intro">
+          Finalize seu primeiro mês dominando a arte de validar dados complexos
+          e tratar erros de forma global e padronizada.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. FluentValidation</h2>
+        <p>
+          Esqueça os Data Annotations limitados. Crie regras de negócio ricas,
+          testáveis e desacopladas do seu modelo de dados.
+        </p>
+        <pre><code class="csharp">RuleFor(x => x.ZipCode).NotEmpty().Matches(RegexPatterns.Zip);</code></pre>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. IExceptionHandler (.NET 8)</h2>
+        <div class="callout serious">
+          <strong>Segurança em Primeiro Lugar</strong>
+          Nunca exponha detalhes técnicos em erros de produção. Use o tratamento
+          global para retornar ProblemDetails limpos enquanto loga os dados
+          sensíveis internamente.
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>3. Conclusão do Mês 1</h2>
+        <div
+          class="card"
+          style="
+            background: rgba(74, 222, 128, 0.1);
+            border: 1px solid #4ade80;
+            padding: 30px;
+            text-align: center;
+          "
+        >
+          <h2 style="color: #4ade80; margin-top: 0">Módulo 1 Concluído! 🎓</h2>
+          <p>
+            Você agora possui a base técnica necessária para atuar como
+            desenvolvedor .NET em qualquer projeto moderno internacional.
+            Próxima parada: **Angular 17+**.
+          </p>
+        </div>
+      </section>
+
+      <footer class="status-footer" style="margin-top: 40px">
+        <p><strong>Fim do Primeiro Mês de Estudos!</strong> 🚀</p>
+        <p><span class="checkbox"></span> Status: Módulo Finalizado</p>
+      </footer>
+    </div>
+  </body>
+</html>

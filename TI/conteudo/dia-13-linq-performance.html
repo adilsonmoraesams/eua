@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 13: LINQ Performance - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Hardware Optimization</div>
+        <h1>Dia 13: LINQ Performance & Parallelism</h1>
+        <p class="intro">
+          Extraia cada gota de performance do hardware moderno. Aprenda quando
+          usar o Parallel LINQ e como evitar o custo oculto da memória no heap.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. PLINQ: Paralelismo sem Esforço</h2>
+        <p>
+          Use todos os núcleos do seu servidor para processar grandes volumes de
+          dados em memória com <span class="code-inline">.AsParallel()</span>.
+        </p>
+        <div class="callout tip">
+          <strong>When to use?</strong>
+          Ideal para operações puramente de CPU em coleções com milhares de
+          itens. Cuidado com o overhead em listas pequenas!
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. O Custo da Memória</h2>
+        <p>
+          Cada operador LINQ cria um novo objeto iterador. Em cenários críticos,
+          isso gera trabalho extra para o Garbage Collector.
+        </p>
+        <div class="card" style="background: rgba(248, 113, 113, 0.05)">
+          <h4 style="color: #f87171; margin-top: 0">Heap Allocation</h4>
+          <p style="font-size: 0.85rem">
+            O LINQ é amigável ao dev, mas caro para o coletor de lixo. Em
+            caminhos críticos de performance (Hot Paths), prefira spans e loops
+            simples.
+          </p>
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>🎓 Microsoft Academy / Learn</h2>
+        <div
+          class="card-grid"
+          style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))"
+        >
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/standard/parallel-programming/introduction-to-plinq"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">PLINQ Guide</h3>
+            <p>Introdução ao Parallel LINQ.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/linq/performance"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Optimization</h3>
+            <p>Dicas de performance para consultas LINQ.</p>
+          </a>
+          <a
+            href="https://benchmarkdotnet.org/"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Benchmarks</h3>
+            <p>Aprenda a medir a performance do seu código.</p>
+          </a>
+        </div>
+      </section>
+
+      <footer class="status-footer">
+        <p>Próximo Passo: <strong>Complex Operators & Manipulation</strong></p>
+        <p><span class="checkbox"></span> Status: Mastered</p>
+      </footer>
+    </div>
+  </body>
+</html>

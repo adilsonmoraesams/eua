@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 24: CQRS Theory - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Architecture: Separation</div>
+        <h1>Dia 24: A Teoria do CQRS</h1>
+        <p class="intro">
+          Por que carregar o peso do mundo em todas as consultas? Aprenda a
+          separar suas operações de leitura e escrita para atingir escala
+          global.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. Segregação de Responsabilidade</h2>
+        <p>
+          Em aplicações enterprise, o modelo que salva dados (Commands) deve ser
+          robusto e cheio de regras. O modelo que lê (Queries) deve ser leve e
+          focado apenas no que a tela precisa.
+        </p>
+        <div class="card-grid">
+          <div class="card" style="background: rgba(248, 113, 113, 0.03)">
+            <h4 style="color: #f87171">Write Model</h4>
+            <p style="font-size: 0.85rem">
+              Foco em Integridade, Validação e Regras de Domínio.
+            </p>
+          </div>
+          <div class="card" style="background: rgba(96, 165, 250, 0.03)">
+            <h4 style="color: #60a5fa">Read Model</h4>
+            <p style="font-size: 0.85rem">
+              Foco em Performance, Latência e Experiência do Usuário.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. Vantagens Estratégicas</h2>
+        <ul>
+          <li>
+            <strong>Otimização de Bancos</strong>: Use SQL para escrita e
+            Redis/ElasticSearch para leitura.
+          </li>
+          <li>
+            <strong>Times Independentes</strong>: Um dev foca no front
+            (leitura), outro no core (escrita).
+          </li>
+          <li>
+            <strong>Segurança</strong>: Proteja dados sensíveis apenas nos
+            modelos de escrita.
+          </li>
+        </ul>
+      </section>
+
+      <footer class="status-footer">
+        <p>Próximo Passo: <strong>MediatR Implementation</strong></p>
+        <p><span class="checkbox"></span> Status: Designing</p>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 17: CA Infrastructure Layer - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Architecture Layer: Implementation</div>
+        <h1>Dia 17: Infraestrutura e Web</h1>
+        <p class="intro">
+          Os detalhes técnicos que dão vida ao sistema. Implemente bancos de
+          dados, integrações externas e APIs sem poluir sua lógica central.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. A Camada Infra</h2>
+        <p>
+          Onde o EF Core reside. É aqui que os contratos (interfaces) definidos
+          nas camadas internas ganham corpo e alma com SQL, Cloud e Arquivos.
+        </p>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. Composition Root (DI)</h2>
+        <div class="callout caution">
+          <strong>O Ponto de Encontro</strong>
+          O Program.cs é o único lugar onde todos os projetos se encontram para
+          configurar a Injeção de Dependência.
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>🎓 Microsoft Academy / Learn</h2>
+        <div
+          class="card-grid"
+          style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))"
+        >
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/architecture/microservices/multi-container-microservice-net-applications/implement-infrastructure-persistence-layer-core"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Persistence</h3>
+            <p>Implementando a persistência na infraestrutura.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/aspnet/core/web-api/"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Web API</h3>
+            <p>Documentação oficial de APIs ASP.NET Core.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/core/extensions/dependency-injection-guidelines"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">DI Guidelines</h3>
+            <p>Diretrizes de injeção para apps complexos.</p>
+          </a>
+        </div>
+      </section>
+
+      <footer class="status-footer">
+        <p>
+          Fim do Módulo de Arquitetura. Próximo:
+          <strong>SOLID Deep Dive</strong>
+        </p>
+        <p><span class="checkbox"></span> Status: Mastered</p>
+      </footer>
+    </div>
+  </body>
+</html>

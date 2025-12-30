@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 23: Generic Repository - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Persistence: Efficiency</div>
+        <h1>Dia 23: Repositórios Genéricos</h1>
+        <p class="intro">
+          Não se repita. Aprenda a criar uma base sólida de CRUD que sirva para
+          todas as suas entidades, mantendo a flexibilidade para casos
+          especiais.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. Padrão DRY (Don't Repeat Yourself)</h2>
+        <p>
+          Use Generics para implementar as funções básicas de busca e gravação
+          uma única vez. Ganhe velocidade de desenvolvimento sem perder o
+          desacoplamento.
+        </p>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. Quando especializar?</h2>
+        <div class="card" style="background: rgba(255, 255, 255, 0.03)">
+          <h4 style="color: #60a5fa; margin-top: 0">Trade-off de Design</h4>
+          <p style="font-size: 0.85rem">
+            Use o Repositório Genérico para 90% dos casos. Para consultas
+            complexas ou relacionamentos pesados, crie repositórios específicos
+            que estendem a base.
+          </p>
+        </div>
+      </section>
+
+      <footer class="status-footer">
+        <p>
+          Fim do Módulo de Persistência. Próximo: <strong>CQRS Theory</strong>
+        </p>
+        <p><span class="checkbox"></span> Status: Mastered</p>
+      </footer>
+    </div>
+  </body>
+</html>

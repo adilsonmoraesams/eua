@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 11: LINQ Internals - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Masterclass LINQ</div>
+        <h1>Dia 11: LINQ Internals & Yield</h1>
+        <p class="intro">
+          Abra o capô do C#. Descubra como o compilador transforma seu código em
+          máquinas de estado eficientes e como o streaming de dados economiza
+          memória.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. Yield Return e Máquina de Estados</h2>
+        <p>
+          O <span class="code-inline">yield</span> é uma das palavras-chave mais
+          poderosas do C#. Ele permite que um método retorne itens um a um sem
+          precisar carregar a lista completa na RAM.
+        </p>
+        <div class="callout tip">
+          <strong>Otimização Oculta</strong>
+          Quando você usa yield, o compilador cria uma classe oculta que
+          preserva o estado da execução a cada iteração.
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. Anatomia do Deferred Execution</h2>
+        <p>
+          A maioria dos operadores LINQ são <strong>Lazy</strong>. Eles não
+          fazem nada até que você peça o resultado final.
+        </p>
+        <div class="card" style="background: rgba(255, 255, 255, 0.03)">
+          <h4 style="color: #60a5fa; margin-top: 0">Fluxo de Execução:</h4>
+          <ol style="font-size: 0.9rem">
+            <li>Definição da Query (Zero custo CPU)</li>
+            <li>Cadeia de Comandos (Acúmulo de lógica)</li>
+            <li>Materialização (Chama ToList, ToArray ou ForEach)</li>
+          </ol>
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>🎓 Microsoft Academy / Learn</h2>
+        <div
+          class="card-grid"
+          style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))"
+        >
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/linq/"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">LINQ Intro</h3>
+            <p>Visão geral da tecnologia LINQ no C#.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/linq/query-syntax-and-method-syntax-in-linq"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Syntax</h3>
+            <p>Query Syntax vs Method Syntax.</p>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/linq/standard-query-operators-overview"
+            target="_blank"
+            class="card"
+            style="text-decoration: none; border-color: #0078d4"
+          >
+            <h3 style="color: #0078d4">Operators</h3>
+            <p>Guia dos operadores padrão de consulta.</p>
+          </a>
+        </div>
+      </section>
+
+      <footer class="status-footer">
+        <p>Próximo Passo: <strong>Expression Trees (O tradutor SQL)</strong></p>
+        <p><span class="checkbox"></span> Status: Mastered</p>
+      </footer>
+    </div>
+  </body>
+</html>

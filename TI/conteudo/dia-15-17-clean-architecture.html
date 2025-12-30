@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dia 15-17: Clean Architecture - Estudo Mercado Americano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="../index.html" class="nav-link">← Voltar para o Índice</a>
+        <div class="badge">Professional Architecture</div>
+        <h1>Dia 15-17: Clean Architecture - O Padrão Ouro</h1>
+        <p class="intro">
+          Prepare-se para o mercado sênior. Aprenda a separar responsabilidades,
+          proteger seu domínio e criar sistemas que duram décadas.
+        </p>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>1. A Regra de Dependência</h2>
+        <p>
+          O coração do sistema é o <strong>Domain</strong>. Ele não deve
+          conhecer nada do mundo externo. As dependências fluem sempre em
+          direção ao centro.
+        </p>
+        <div class="card-grid">
+          <div class="card" style="border: 1px solid #60a5fa">
+            <h3 style="color: #60a5fa">Domain</h3>
+            <p>Entidades e Regras de Negócio puras.</p>
+          </div>
+          <div class="card">
+            <h3>Application</h3>
+            <p>Casos de Uso e Orquestração.</p>
+          </div>
+          <div class="card">
+            <h3>Infrastructure</h3>
+            <p>EF Core, APIs, File System.</p>
+          </div>
+        </div>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>2. Benefícios Arquiteturais</h2>
+        <ul>
+          <li>
+            <strong>Independência de Banco</strong>: Troque de tecnologia sem
+            dor.
+          </li>
+          <li>
+            <strong>Testabilidade Extrema</strong>: Teste o negócio sem subir o
+            banco.
+          </li>
+          <li>
+            <strong>Modularidade</strong>: Código limpo e fácil de delegar em
+            times grandes.
+          </li>
+        </ul>
+      </section>
+
+      <hr />
+
+      <footer class="status-footer">
+        <p>Próximo Passo: <strong>SOLID Principles Deep Dive</strong></p>
+        <p><span class="checkbox"></span> Status: Pendente</p>
+      </footer>
+    </div>
+  </body>
+</html>
